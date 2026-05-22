@@ -1,0 +1,2 @@
+Top Product: Product A
+Top Region: West
